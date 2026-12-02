@@ -14,7 +14,7 @@ import solutionsArtwork from './assets/solutions-illustration.svg';
 import pricingArtwork from './assets/pricing-illustration.svg';
 import contactArtwork from './assets/contact-illustration.svg';
 import featuresArtwork from './assets/features-illustration.svg';
-import nexoraLogo from './assets/nexora-logo-cropped.png';
+import nexoraLogo from './assets/nexgen-logo.png';
 
 // ==========================================
 // PLATFORM GROUPS
@@ -204,11 +204,11 @@ export const fade = {
 
 export function Logo() {
     return (
-        <a className="brand" href="/" aria-label="Nexora HR home">
+        <a className="brand" href="/" aria-label="NexGen HR home">
             <img
                 className="brand-logo"
                 src={nexoraLogo}
-                alt="Nexora HR"
+                alt="NexGen HR"
             />
         </a>
     );
