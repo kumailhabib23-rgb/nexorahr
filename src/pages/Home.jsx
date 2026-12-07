@@ -31,7 +31,7 @@ export function Home() {
                     <h1>One platform for <span>people, projects & progress.</span></h1>
                     <p className="hero-lead">Bring HR management, team operations, AI assistance, and NGO partner collaboration together in one connected workspace.</p>
                     <div className="hero-buttons">
-                        <a href="/contact" className="btn btn-primary btn-large">Explore Nexora HR <ArrowRight size={18} /></a>
+                        <a href="/contact" className="btn btn-primary btn-large">Explore NexGen HR <ArrowRight size={18} /></a>
                         <a href="/features" className="btn btn-outline btn-large">Discover features</a>
                     </div>
                     <div className="trust-row">
@@ -137,7 +137,7 @@ export function Home() {
                 <div className="section-heading">
                     <div className="eyebrow centered">Quick answers</div>
                     <h2>A few things teams <span>often ask.</span></h2>
-                    <p>Learn how Nexora brings people, work, AI assistance, and partners together.</p>
+                    <p>Learn how NexGen brings people, work, AI assistance, and partners together.</p>
                 </div>
                 <div className="home-faq-list">
                     {homeFaqs.map(([question, answer], index) => <details className="home-faq-item" key={question} open={index === 0}>

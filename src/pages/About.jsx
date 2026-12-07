@@ -17,7 +17,7 @@ export function About() {
                 <div className="about-grid">
                     <div className="about-visual">
                         <div className="about-panel">
-                            <div className="panel-head"><i /><i /><i /><small>nexora / people insights</small></div>
+                            <div className="panel-head"><i /><i /><i /><small>nexgen / people insights</small></div>
                             <div className="panel-content">
                                 <div className="panel-title">Your people. Your progress.</div>
                                 <div className="panel-kpis">
@@ -38,7 +38,7 @@ export function About() {
                         <ul>{['One connected employee experience', 'Clear workflows and timely approvals', 'Project-scoped partner collaboration', 'AI assistance with human oversight'].map(item => <li key={item}><Check />{item}</li>)}</ul>
                     </div>
                 </div>
-                <div className="about-facts" aria-label="Nexora HR platform facts">
+                <div className="about-facts" aria-label="NexGen HR platform facts">
                     {stats.map((stat, index) => <motion.article className="about-fact" key={stat.label} variants={fade} initial="hidden" whileInView="show" viewport={{ once: true }} transition={{ delay: index * .08 }}><span className="about-fact-value">{stat.value}</span><div><h3>{stat.label}</h3><p>{stat.note}</p></div></motion.article>)}
                 </div>
             </div>
