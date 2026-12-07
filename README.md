@@ -1,6 +1,6 @@
-# Nexora HR — Multi-page marketing website
+# NexGen HR — Multi-page marketing website
 
-A responsive React + Vite public website using the Nexora HR navy/indigo/purple visual identity.
+A responsive React + Vite public website using the NexGen HR navy/indigo/purple visual identity.
 
 ## Pages
 - `/` — Home
@@ -9,7 +9,7 @@ A responsive React + Vite public website using the Nexora HR navy/indigo/purple 
 - `/ai-tools` — HR, task and partner assistants with human-oversight notes
 - `/partners` — NGO partner portal, project scope, permissions and exports
 - `/solutions` — Organization types and use cases
-- `/about` — About Nexora HR
+- `/about` — About NexGen HR
 - `/pricing` — Custom pricing enquiry
 - `/contact` — Contact form demo
 

@@ -14,7 +14,7 @@ import solutionsArtwork from './assets/solutions-illustration.svg';
 import pricingArtwork from './assets/pricing-illustration.svg';
 import contactArtwork from './assets/contact-illustration.svg';
 import featuresArtwork from './assets/features-illustration.svg';
-import nexoraLogo from './assets/nexora-logo-cropped.png';
+import nexoraLogo from './assets/nexgen-logo.png';
 
 // ==========================================
 // PLATFORM GROUPS
@@ -163,8 +163,8 @@ export const homeAudiences = [
 
 export const homeFaqs = [
     [
-        'What can Nexora HR help our team manage?',
-        'Nexora brings people records, attendance and leave, team tasks, responsible AI assistance, and partner collaboration into one connected platform.'
+        'What can NexGen HR help our team manage?',
+        'NexGen brings people records, attendance and leave, team tasks, responsible AI assistance, and partner collaboration into one connected platform.'
     ],
     [
         'Can partner access be limited to selected projects?',
@@ -175,7 +175,7 @@ export const homeFaqs = [
         'No. AI assistance is advisory. It does not automatically make payroll decisions, verify evidence, or replace human judgment.'
     ],
     [
-        'Is Nexora only for NGO teams?',
+        'Is NexGen only for NGO teams?',
         'No. The platform is designed for growing businesses, HR teams, distributed teams, and organizations coordinating work with NGO partners.'
     ]
 ];
@@ -204,11 +204,11 @@ export const fade = {
 
 export function Logo() {
     return (
-        <a className="brand" href="/" aria-label="Nexora HR home">
+        <a className="brand" href="/" aria-label="NexGen HR home">
             <img
                 className="brand-logo"
                 src={nexoraLogo}
-                alt="Nexora HR"
+                alt="NexGen HR"
             />
         </a>
     );
@@ -352,7 +352,7 @@ export function Footer() {
 
                 <div>
                     <h4>Company</h4>
-                    <a href="/about">About Nexora</a>
+                    <a href="/about">About NexGen</a>
                     <a href="/solutions">Solutions</a>
                     <a href="/pricing">Pricing</a>
                     <a href="/contact">Contact</a>
@@ -375,7 +375,7 @@ export function Footer() {
 
             <div className="container footer-bottom">
                 <span>
-                    © {new Date().getFullYear()} Nexora HR. All rights reserved.
+                    © {new Date().getFullYear()} NexGen HR. All rights reserved.
                 </span>
 
                 <span>
@@ -660,7 +660,7 @@ export function AboutHero() {
                     </h1>
 
                     <p>
-                        Nexora HR connects people, projects, and partners
+                        NexGen HR connects people, projects, and partners
                         so teams can focus on the work that matters.
                     </p>
 
